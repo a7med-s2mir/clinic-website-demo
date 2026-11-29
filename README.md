@@ -1,19 +1,24 @@
-# Nile Dental Clinic: demo website
+# Nile Dental Clinic (demo website)
 
-A bilingual (Arabic/English) landing site for a dental clinic: services, doctors, prices and booking through WhatsApp.
+A bilingual (Arabic / English, RTL / LTR) landing site for a **fictional** dental clinic. Personal portfolio project by Ahmad Samir. Not a real clinic and not client work. All names, prices and reviews are made up.
 
-> **Demo / personal project by Ahmed Samir. Not client work.** The clinic, doctor names, prices and phone number are made up.
+**Live demo:** https://a7med-s2mir.github.io/clinic-website-demo/
 
 ![Desktop](screenshots/desktop.svg)
 
 ## Features
-- Arabic (RTL) by default with an English toggle that also flips the layout direction
-- Responsive: 3 columns on desktop, 2 on tablet, 1 on phone
-- Booking form with validation, blocks Fridays (closed day), and opens WhatsApp with a ready message
-- No frameworks, no build step: plain HTML, CSS and JavaScript
+- Modern responsive design (desktop, tablet, mobile with a sticky booking bar), Cairo Arabic font
+- Hand-made SVG illustrations (hero, doctors, clinic gallery, before/after): no stock photos, no external images
+- Motion: staged hero entrance, scroll reveals, count-up numbers, floating cards, card tilt, button ripple, scroll progress bar, auto-playing testimonials, respects `prefers-reduced-motion`
+- Draggable before/after whitening slider (pointer + touch)
+- Gallery with lightbox, FAQ accordion, language toggle that remembers your choice
+- Working booking flow: service, doctor, date, time slots (Fridays closed, past and taken slots disabled), validation (Egyptian mobile format), confirmation, "my bookings" list with cancel. Data stays in `localStorage` only.
 
-## Use it for a real client
-Change `PHONE` in `script.js`, then replace the texts, doctors and prices.
+![Booking](screenshots/booking.svg)
+![Mobile](screenshots/mobile.svg)
 
 ## Run
-Open `index.html`, or deploy the folder to GitHub Pages / Vercel / Netlify.
+No build step. Open `index.html`, or serve the folder (`npx serve .`). Add `?noanim` to the URL to disable animations (used for screenshots).
+
+## Stack
+HTML, CSS, vanilla JavaScript. No dependencies. Google Fonts (Cairo) is the only external request.
